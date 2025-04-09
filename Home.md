@@ -5,7 +5,7 @@ Welcome to the obs wiki!
 
 准备目标源的ra, dec
 
-##### 观测当晚
+### 观测当晚
 
 ###### 操作CHILI曝光
 
@@ -13,5 +13,18 @@ Welcome to the obs wiki!
 
 ###### 操作CHILI导星
 
+###### 观测中的快视功能
 
-##### 数据存储和拷贝
+
+### 观测结束后
+
+数据存储和拷贝：
+
+数据处理：
+
+WCS定标
+
+pipeline
+
+
+
