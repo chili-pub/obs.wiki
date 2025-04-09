@@ -3,7 +3,9 @@ Welcome to the obs wiki!
 
 ### 观测前准备
 
-准备目标源的ra, dec
+准备目标源的ra, dec, 获得目标源FITS图像，以便证认目标源的位置。
+
+准备记录log文件
 
 ### 观测当晚
 
