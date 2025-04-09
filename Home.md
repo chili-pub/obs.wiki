@@ -5,8 +5,6 @@ Welcome to the obs wiki!
 
 准备目标源的ra, dec
 
-![test](https://github.com/chili-pub/obs/blob/main/Picture1.png) 
-
 ##### 观测当晚
 
 ###### 操作CHILI曝光
