@@ -17,8 +17,12 @@ Welcome to the obs wiki!
         >     dec_ifs = '+39:24:21.056'
         >     ifs2others(ra_ifs, dec_ifs, 'NGC4151.reg')
 
-	* 在ds9打开FITS图像，在Region中选择Open Regions, 加载chili_fov所输出的.reg文件
+	* 在ds9打开FITS图像，在Region中选择Open Regions, 加载chili_fov所输出的.reg文件。
+	* 结果如下图所示。当目标源进入IFS视场时，要求耐焦导星视场内有足够的亮星，便于导星和后期证认坐标。
 
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/Picture2.png">
+        </div>
 
 * 准备记录观测的log文件
 	* [log文件示例](https://github.com/chili-pub/obs/blob/main/log_example.xlsx)
