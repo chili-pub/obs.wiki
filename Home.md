@@ -3,7 +3,7 @@ Welcome to the obs wiki!
 
 ### 观测前准备
 
-* 准备目标源的ra, dec 
+* 准备目标源的ra, dec（hms,dms格式）
 	* 例如，需要观测NGC4151中心区域，它的坐标为RA: 12:10:32.5812, DEC: +39:24:21.056
 	* 如果需要观测对应的sky, 需要准备Sky的坐标
 * 确认目标源在当日满足观测需求 
@@ -41,6 +41,7 @@ Welcome to the obs wiki!
     * 登陆耐焦导星的服务器：ssh eng@10.18.0.30  密码：ljgtoo1
     * 运行命令：chili_fg02.sh 20250404 66  (需要将20250404修改为当晚的观测日期， 66修改为观测的导星的文件名，在显示屏幕上有)
     * 运行后会输出一个offset值，例如下图，将这个offset值报给观测助手，则将指向你的目标源位置
+
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture23.png">
         </div>
@@ -49,6 +50,10 @@ Welcome to the obs wiki!
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture24.png">
         </div>
+* 等待观测助手成功导星。若视场范围内亮星较少，可采用单星模式进行导星，并延长导星相机的曝光时间。
+    * 若无法成功导上，在曝光过程中的星像会被拉长。
+
+* 
 
 ###### 操作耐焦导星
 
