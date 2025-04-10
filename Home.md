@@ -5,6 +5,7 @@ Welcome to the obs wiki!
 
 * 准备目标源的ra, dec 
 	* 例如，需要观测NGC4151中心区域，它的坐标为RA: 12:10:32.5812, DEC: +39:24:21.056
+	* 如果需要观测对应的sky, 需要准备Sky的坐标
 * 确认目标源在当日满足观测需求 
 	* 在[Object Visibility ](https://astro.ing.iac.es/staralt/) 网页中选择丽江观测站，在坐标栏中输入目标源的ra, dec
 	* 检查观测条件。例如，是否满足目标源的地平高度>40度，离月亮较远，等等。
@@ -29,7 +30,25 @@ Welcome to the obs wiki!
 
 ### 观测当晚
 
-###### 操作CHILI曝光
+* 打开CHILI主机。
+    * 首次开机需要完成基本设置（[CHILI主机准备](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9COWL#chili%E4%B8%BB%E6%9C%BA%E5%87%86%E5%A4%87)）并熟悉界面。
+    * 如果已经是第二天操作，仪器处于待机状态，则可以跳过
+
+* 等待观测助手将望远镜设置为耐焦模式。
+* 望远镜到位后，将目标源坐标ra,dec（hms,dms格式）告诉观测助手，进行指向。
+
+* 解算导星位置，计算此时指向位置与目标位置的偏离量（offset）
+    * 登陆耐焦导星的服务器：ssh eng@10.18.0.30  密码：ljgtoo1
+    * 运行命令：chili_fg02.sh 20250404 66  (需要将20250404修改为当晚的观测日期， 66修改为观测的导星的文件名，在显示屏幕上有)
+    * 运行后会输出一个offset值，例如下图，将这个offset值报给观测助手，则将指向你的目标源位置
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture23.png">
+        </div>
+* 检验offset之后指向是否正确
+    * 对比此时耐焦导星视场中的星像与准备好的FITS图像中导星视场的位置是否一致
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture24.png">
+        </div>
 
 ###### 操作耐焦导星
 
