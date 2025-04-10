@@ -14,7 +14,7 @@
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture13.png">
         </div>
-* 勾选`Reset Controller`和`TIM Download`两个复选框，点击左上角`APPLY`按钮，这样就加载了tim*.lod文件（如图4中红圈）
+* 勾选`Reset Controller`和`TIM Download`两个复选框，点击左上角`APPLY`按钮，这样就加载了tim*.lod文件
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture14.png">
         </div>
@@ -52,9 +52,14 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture20.png">
         </div>
 
+#### CCD光纤排列
 * 双通道读出模式下，CCD上的光纤排列情况
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture21.png">
+        </div>
+* 对应二维图像中的光纤排列如下图所示。1-237号在A罐中，对应CCD下方两块区域；248-494号在B罐中，对应CCD上方两块区域。
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture22.png">
         </div>
 
 ### 对目标源曝光
