@@ -3,7 +3,7 @@ Welcome to the obs wiki!
 
 ### 观测前准备
 
-准备目标源的ra, dec, 获得目标源FITS图像，以便证认目标源的位置。
+准备目标源的ra, dec, 获得目标源FITS图像，以便证认目标源的位置。 [获得大视场的FITS图像](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%A4%A7%E8%A7%86%E5%9C%BA%E7%9A%84FITS%E5%9B%BE%E5%83%8F)
 
 准备记录log文件
 
