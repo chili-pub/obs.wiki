@@ -21,7 +21,7 @@ Welcome to the obs wiki!
 	* 结果如下图所示。当目标源进入IFS视场时，要求耐焦导星视场内有足够的亮星，便于导星和后期证认坐标。
 
         <div align=left>
-        <img src="https://github.com/chili-pub/obs/blob/main/Picture2.png">
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture2.png">
         </div>
 
 * 准备记录观测的log文件
