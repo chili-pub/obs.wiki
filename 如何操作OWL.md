@@ -1,4 +1,4 @@
-## CHILI主机准备
+# CHILI主机准备
 ### 开机
 * 打开计算机，将显示屏换到CHILI显示屏上，按下图中1按钮即可。
         <div align=left>
@@ -62,7 +62,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture22.png" width="700px">
         </div>
 
-## 对目标源曝光
+# 对目标源曝光
 
 * 在桌面chili文件夹下面建一个对应本次观测的新文件夹（可能需额外开一个终端窗口完成这个任务）。
 
@@ -84,7 +84,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture25.png" width="700px">
         </div>
 
-## 对定标灯操作（Flat, Lamp）
+# 对定标灯操作（Flat, Lamp）
 
 * 确保定标等通电，网线已连好。
 
@@ -119,19 +119,22 @@
     * 例如，输入5－1－1－yes－enter 键后即可打开cd灯
     * **一定****记****得用完后关定****标****灯**，telnet窗口过一段时间就被踢出去了，但开着的灯未关，所以一定要执行把灯关掉的操作，即使需要重新进一次telnet界面。
 
-* 灯谱信息
+### 灯谱信息
 
-    * Cd
+* Cd
+
     <div align=left>
     <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture28.png" width="700px">
     </div>
 
-    * Hg
+* Hg
+
     <div align=left>
     <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture29.png" width="700px">
     </div>
 
-    * Ne
+* Ne
+
     <div align=left>
     <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture30.png" width="700px">
     <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture31.png" width="700px">
