@@ -1,4 +1,4 @@
-### 观测前准备
+# 观测前准备
 
 * 准备目标源的ra, dec（hms,dms格式）
 	* 例如，需要观测NGC4151中心区域，它的坐标为RA: 12:10:32.5812, DEC: +39:24:21.056
@@ -25,7 +25,7 @@
 * 准备记录观测的log文件
 	* [log文件示例](https://github.com/chili-pub/obs/blob/main/log_example.xlsx)
 
-### 观测当晚
+# 观测当晚
 
 * 打开CHILI主机。
     * 首次开机需要完成基本设置（[CHILI主机准备](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9COWL#chili%E4%B8%BB%E6%9C%BA%E5%87%86%E5%A4%87)）并熟悉界面。
@@ -60,10 +60,10 @@
 
 
 
-###### 观测中的快视功能
+### 观测中的快视功能
 
 
-### 观测结束后
+# 观测结束后
 
 * 数据存储和拷贝：
 
