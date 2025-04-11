@@ -28,7 +28,7 @@
 # 观测当晚
 
 1. 打开CHILI主机。
-    * 首次开机需要完成基本设置（[CHILI主机准备](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9COWL#chili%E4%B8%BB%E6%9C%BA%E5%87%86%E5%A4%87)）并熟悉界面。
+    * 首次开机需要完成基本设置（[CHILI主机准备](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9CCHILI%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6%E2%80%90%E2%80%90OWL#chili%E4%B8%BB%E6%9C%BA%E5%87%86%E5%A4%87)）并熟悉界面。
     * 如果已经是第二天操作，仪器处于待机状态，则可以跳过
 
 2. 打开CHILI导星电脑
@@ -57,14 +57,14 @@
     * 若无法成功导上，在曝光过程中的星像会被拉长。
 
 8. 导星成功后，操作CHILI主机，进行IFS曝光
-    * [如何操作CHILI-IFS曝光](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9COWL#%E5%AF%B9%E7%9B%AE%E6%A0%87%E6%BA%90%E6%9B%9D%E5%85%89) 
+    * [如何操作CHILI-IFS曝光](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9CCHILI%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6%E2%80%90%E2%80%90OWL#%E5%AF%B9%E7%9B%AE%E6%A0%87%E6%BA%90%E6%9B%9D%E5%85%89)
 
 9. 根据需要，切换目标源对应的sky或者切换至下一个目标源，进行曝光（即重复步骤4-8）。
 
 10. 选择合适的标准星，将ra, dec告知观测助手，再次重复步骤4-8进行曝光。
 
 11. 在观测开始前或后空余的时间，拍摄bias, flat, 及灯谱。
-    * [如何拍摄定标灯谱](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9COWL#%E5%AF%B9%E5%AE%9A%E6%A0%87%E7%81%AF%E6%93%8D%E4%BD%9Cflat-lamp) 
+    * [如何拍摄定标灯谱](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9CCHILI%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6%E2%80%90%E2%80%90OWL#%E5%AF%B9%E5%AE%9A%E6%A0%87%E7%81%AF%E6%93%8D%E4%BD%9Cflat-lamp)
 
 ### 观测中的快视功能
 
