@@ -7,7 +7,8 @@
 	* 在[Object Visibility ](https://astro.ing.iac.es/staralt/) 网页中选择丽江观测站，在坐标栏中输入目标源的ra, dec
 	* 检查观测条件。例如，是否满足目标源的地平高度>40度，离月亮较远，等等。
 * 获得目标源FITS图像，以便证认目标源的位置。
-	* [获得大视场的FITS图像](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%A4%A7%E8%A7%86%E5%9C%BA%E7%9A%84FITS%E5%9B%BE%E5%83%8F)
+	* CHILI-IFS与导星之间覆盖约15角分的视场，所以要求证认的FITS图像至少30*30角分以上。
+	* [如何获得大视场的FITS图像](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%A4%A7%E8%A7%86%E5%9C%BA%E7%9A%84FITS%E5%9B%BE%E5%83%8F)
 * 获得CHILI视场、耐焦视场、CHILI导星视场的相对位置关系
 	* 下载[chili_fov.py](https://github.com/chili-pub/obs/blob/main/chili_fov.py)程序，输入目标源的ra,dec, 运行程序，生成.reg文件
 
