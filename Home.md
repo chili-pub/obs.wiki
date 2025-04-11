@@ -23,7 +23,7 @@
         </div>
 
 * 准备记录观测的log文件
-	* [log文件示例](https://github.com/chili-pub/obs/blob/main/log_example.xlsx)
+	* log文件示例 [see the example](https://github.com/chili-pub/obs/blob/main/log_example.xlsx)
 
 # 观测当晚
 
@@ -32,7 +32,7 @@
     * 如果已经是第二天操作，仪器处于待机状态，则可以跳过
 
 2. 打开CHILI导星电脑
-    * [如何操作CHILI导星](https://github.com/chili-pub/obs/blob/main/CHILI_guider_manual_v2.1.docx)
+    * 如何操作CHILI导星 [see the manual](https://github.com/chili-pub/obs/blob/main/CHILI_guider_manual_v2.1.docx)
 
 3. 等待观测助手将望远镜设置为耐焦模式。
 
@@ -65,6 +65,9 @@
 
 11. 在观测开始前或后空余的时间，拍摄bias, flat, 及灯谱。
     * [如何拍摄定标灯谱](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9CCHILI%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6%E2%80%90%E2%80%90OWL#%E5%AF%B9%E5%AE%9A%E6%A0%87%E7%81%AF%E6%93%8D%E4%BD%9Cflat-lamp)
+
+12. 在观测过程中需要及时记录log文件，反映观测中的信息。例如，fits文件名、目标源名称、曝光时间、天气情况、导星状况、望远镜状况等等。
+
 
 ### 观测中的快视功能
 
