@@ -1,5 +1,5 @@
-### CHILI主机准备
-#### 开机
+## CHILI主机准备
+### 开机
 * 打开计算机，将显示屏换到CHILI显示屏上，按下图中1按钮即可。
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture11.png" width="500px">
@@ -9,7 +9,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture12.png">
         </div>
 
-#### 设置控制器（controller）
+### 设置控制器（controller）
 * 点击setup按钮，打开设置窗口
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture13.png">
@@ -23,7 +23,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture14b.png" width="700px">
         </div>
 
-#### CCD温度控制
+### CCD温度控制
 
 * 点击“奔跑的小人”图标，会弹出温度控制窗口如下，记录CCD的温度
         <div align=left>
@@ -31,7 +31,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture16.png">
         </div>
 
-#### CCD读出设置
+### CCD读出设置
 
 * 点击`Options` > `Debug`(虫虫图标)，如图9；打开`Debug`窗口，如下图。
         <div align=left>
@@ -52,7 +52,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture20.png">
         </div>
 
-#### CCD光纤排列
+### CCD光纤排列
 * 双通道读出模式下，CCD上的光纤排列情况
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture21.png">
@@ -62,7 +62,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture22.png" width="700px">
         </div>
 
-### 对目标源曝光
+## 对目标源曝光
 
 * 在桌面chili文件夹下面建一个对应本次观测的新文件夹（可能需额外开一个终端窗口完成这个任务）。
 
@@ -84,7 +84,7 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture25.png" width="700px">
         </div>
 
-### 对定标灯操作（Flat, Lamp）
+## 对定标灯操作（Flat, Lamp）
 
 * 确保定标等通电，网线已连好。
 
