@@ -93,31 +93,46 @@
     > password: texas （小写）
 
 * 进入如下界面
+    <div align=left>
+    <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture26.png" width="700px">
+    </div>
 
-        <div align=left>
-        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture26.png" width="700px">
-        </div>
+* 输入选择，进入灯的控制页面
 
-* 选择：
-
-输入1，进入Device manager一级，然后选2，然后选1就进入灯的控制页面
-
+    * 输入1，进入Device manager一级，然后选2，然后选1就进入灯的控制页面
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture27.png" width="700px">
         </div>
 
-控制选项有:
+    * 控制选项有:
+1. NONE
+2. Fan_Intake （always on）
+3. Fan_Exhaust (always on)
+4. SLS_Continuum (flat)
+5. Cd-line
+6. Hg-line
+7. Ne_line  （已坏？）
+8. Reflector-solenoid (flat and arc)
+9. Master Control/Configuration
 
-    1. NONE
-    2. Fan_Intake （always on）
-    3. Fan_Exhaust (always on)
-    4. SLS_Continuum (flat)
-    5. Cd-line
-    6. Hg-line
-    7. Ne_line
-    8. Reflector-solenoid (flat and arc)
-    9. Master Control/Configuration
-
-* 可以选择对应的数字来控制灯的开关:
+* 选择对应的数字来控制灯的开关:
     * 例如，输入5－1－1－yes－enter 键后即可打开cd灯
     * **一定****记****得用完后关定****标****灯**，telnet窗口过一段时间就被踢出去了，但开着的灯未关，所以一定要执行把灯关掉的操作，即使需要重新进一次telnet界面。
+
+* 灯谱信息
+
+    * Cd
+    <div align=left>
+    <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture28.png" width="700px">
+    </div>
+
+    * Hg
+    <div align=left>
+    <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture29.png" width="700px">
+    </div>
+
+    * Ne
+    <div align=left>
+    <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture30.png" width="700px">
+    <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture31.png" width="700px">
+    </div>
