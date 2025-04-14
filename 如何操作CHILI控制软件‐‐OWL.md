@@ -1,9 +1,17 @@
 # CHILI主机准备
-### 开机
-* 打开计算机，将显示屏换到CHILI显示屏上，按下图中1按钮即可。
+### 到达圆顶后
+* 在圆顶内，记录CHILI的真空计读数，一般为10^-6。确认情况正常后，可拔下网线接口。
         <div align=left>
-        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture11.png" width="500px">
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture10.png" width="500px">
         </div>
+* 在圆顶内，打开CHILI CCD controller的硬件开关。
+    * controller位于两个CCD之间，正常工作时右下角会有六个绿灯。
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture10b.png" width="500px">
+        </div>
+* 到4楼拿CHILI主机的屏幕和键盘
+
+### CHILI电脑开机
 * 打开终端，输入`owl &`，会弹出一个主窗口和一个log窗口。
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture12.png">
@@ -23,14 +31,6 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture14b.png" width="700px">
         </div>
 
-### CCD温度控制
-
-* 点击“奔跑的小人”图标，会弹出温度控制窗口如下，记录CCD的温度
-        <div align=left>
-        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture15.png">
-        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture16.png">
-        </div>
-
 ### CCD读出设置
 
 * 点击`Options` > `Debug`(虫虫图标)，如图9；打开`Debug`窗口，如下图。
@@ -43,13 +43,21 @@
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture18.png">
         </div>
 
-* 在`Command`下面输入`SOS`，在`arg#0`下面输入：`414c4c` （A和B通道都打开）
+* 在`Command`下面输入`SOS`，在`arg#0`下面输入：`414c4c` （A和B通道都打开），左上角按`RUN`
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture19.png">
         </div>
 * 选`Quad CCD`读出模式，如下图
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture20.png">
+        </div>
+
+### CCD温度控制
+
+* 点击“奔跑的小人”图标，会弹出温度控制窗口如下，记录CCD的温度
+        <div align=left>
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture15.png">
+        <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture16.png">
         </div>
 
 ### CCD光纤排列
