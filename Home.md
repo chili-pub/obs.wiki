@@ -3,7 +3,7 @@
 * 准备一组观测源的ra, dec（hms, dms格式），包括若干组有一定优先排序的目标源及它附近的两块Sky观测区域的位置坐标，另外，每个晚上建议选取两颗流量定标星（也要列出它们的坐标），分别适合观测夜开始的时候观测，以及观测夜结束的时候观测。
 	* 例如，需要观测NGC4151中心区域，它的坐标为RA: 12:10:32.5812, DEC: +39:24:21.056
 	* 一般的CHILI观测目标都是暗弱的面源，相应的sky观测必不可少。因为背景天光随位置和时间都有变化，所以，Sky的位置不宜离目标源太远，而且对暗弱面目标，建议每两次曝光之间都做一次Sky。
-	*流量定标星可从HST、Keck等观测台站上搜索。如果实在不知道怎么选择，可提前和CHILI团队沟通，团队可建议一些CHILI常用的定标星观测。
+	* 流量定标星可从HST、Keck等观测台站上搜索。如果实在不知道怎么选择，可提前和CHILI团队沟通，团队可建议一些CHILI常用的定标星观测。
 * 确认目标源在当日满足观测需求 
 	* 在[Object Visibility ](https://astro.ing.iac.es/staralt/) 网页中选择丽江观测站，在坐标栏中输入目标源的ra, dec
 	* 检查观测条件。例如，是否满足目标源的地平高度>40度，离月亮较远，等等。
@@ -23,7 +23,7 @@
         <div align=left>
         <img src="https://github.com/chili-pub/obs/blob/main/pictures/Picture2.png">
         </div>
-	*这些图像建议保存在某处，以便观测时随时拿出来对照比较，看指向是否是需要的区域。
+	* 这些图像建议保存在某处，以便观测时随时拿出来对照比较，看指向是否是需要的区域。
 
 * 准备记录观测的log文件
 	* log文件示例 [see the example](https://github.com/chili-pub/obs/blob/main/log_example.xlsx)
@@ -57,7 +57,7 @@
     * 首次开机需要完成基本设置（[CHILI主机准备](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9CCHILI%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6%E2%80%90%E2%80%90OWL#chili%E4%B8%BB%E6%9C%BA%E5%87%86%E5%A4%87)）并熟悉界面。
     * 如果已经是第二天操作，仪器处于待机状态，则可以跳过
     * 打开以后，可以做一个0s曝光的尝试，注意OWL操作
-    * 除了OWL，还需要打开定标灯页面，以便更方便地操作定标灯观测。
+    * 除了OWL，还需要打开定标灯页面(在浏览器上打开10.18.0.93/logon.htm页面, [定标灯操作](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9C%E5%AE%9A%E6%A0%87%E7%81%AF%E8%BF%9B%E8%A1%8C%E5%AE%9A%E6%A0%87%E7%81%AF%E8%A7%82%E6%B5%8B))，以便更方便地操作定标灯观测。
 
 
 2. 打开CHILI导星电脑
