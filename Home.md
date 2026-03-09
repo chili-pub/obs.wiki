@@ -12,7 +12,7 @@
 	* CHILI-IFS与导星之间覆盖约15角分的视场，所以要求证认的FITS图像至少30*30角分以上。
 	* [如何获得大视场的FITS图像](https://github.com/chili-pub/obs/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%A4%A7%E8%A7%86%E5%9C%BA%E7%9A%84FITS%E5%9B%BE%E5%83%8F)
 4. 获得CHILI视场、耐焦视场、CHILI导星视场的相对位置关系
-	* 下载[chili_fov.py](https://github.com/chili-pub/obs/blob/main/chili_fov.py)程序，输入目标源的ra,dec, 运行程序，生成.reg文件
+	* 下载[chili_offset_2512.py](https://github.com/chili-pub/obs/blob/main/chili_fov.py)程序，输入目标源的ra,dec, 运行程序，生成.reg文件
 
         >     ra_ifs = '12:10:32.5812'
         >     dec_ifs = '+39:24:21.056'
